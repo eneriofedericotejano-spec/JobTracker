@@ -1,7 +1,10 @@
 import JobRow from './JobRow.jsx';
 import EmptyState from '../../components/EmptyState.jsx';
+import { useJob } from '../../hooks/jobHooks.js';
 
-export default function JobTable({jobs}) {
+export default function JobTable() {
+
+  const jobs = useJob();
 
   return (
     <section>
