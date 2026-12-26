@@ -18,7 +18,7 @@ export default function JobTable() {
               <th>Customer Name</th>
               <th>Contact</th>
               <th>Address</th>
-              <th>gadget</th>
+              <th>Gadget</th>
               <th>Issue</th>
               <th>Status</th>
             </tr>
