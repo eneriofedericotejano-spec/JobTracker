@@ -1,15 +1,14 @@
 import JobRow from './JobRow.jsx';
 import EmptyState from '../../components/EmptyState.jsx';
-import { useJob } from '../../hooks/jobHooks.js';
+import { useJobs } from '../../hooks/jobHooks.js';
 
 export default function JobTable() {
-
-  const jobs = useJob();
+  const jobs = useJobs();
 
   return (
     <section>
       {jobs.length === 0 ? (
-        <EmptyState message={"No Item!"}/>
+        <EmptyState message={'No Item!'} />
       ) : (
         <table>
           <thead>
@@ -18,7 +17,7 @@ export default function JobTable() {
               <th>Customer Name</th>
               <th>Contact</th>
               <th>Address</th>
-              <th>gadget</th>
+              <th>Gadget</th>
               <th>Issue</th>
               <th>Status</th>
             </tr>

@@ -1,17 +1,18 @@
 import { JobContext, JobDispatchContext } from './context.jsx';
-import Data from '../data/data.js';
+import jobData from '../data/data.js';
 import { jobReducer } from './jobReducer.jsx';
 import { useReducer } from 'react';
 
 export default function JobProvider({ children }) {
-    
-  // Para sa Reducer to, at ginamit din para sa context as value.
-  const [jobs, dispatch] = useReducer(jobReducer, Data);
+  //Initialize ang state gamit ang reducer at usereducer na ang initial value is jobData.
+  const [jobs, dispatch] = useReducer(jobReducer, jobData);
 
   return (
-    // Para sa Context to
+    // Gamitin ang contexts at lagyan ng value. I wrap aito sa children.
     <JobContext value={jobs}>
-      <JobDispatchContext value={dispatch}>{children}</JobDispatchContext>
+      <JobDispatchContext value={dispatch}>
+        {children}
+        </JobDispatchContext>
     </JobContext>
   );
 }

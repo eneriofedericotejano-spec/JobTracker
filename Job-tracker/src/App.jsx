@@ -4,9 +4,10 @@ import JobProvider from './state/JobProvider.jsx';
 export default function App() {
   return (
     <>
-    <JobProvider>
-      <JobPage/>
-    </JobProvider>
+    {/* IWrap ang JobPage sa Provider. */}
+      <JobProvider>
+        <JobPage />
+      </JobProvider>
     </>
   );
 }
