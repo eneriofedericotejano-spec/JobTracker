@@ -11,7 +11,7 @@ export default function JobPage() {
     setIsOpen(true);
   }
 
-  function isClose() {
+  function closeModal() {
     setIsOpen(false);
   }
 
@@ -20,7 +20,9 @@ export default function JobPage() {
       <h1>Jobs</h1>
       <JobTable />
       <Button onClick={addButton}> Add Job</Button>
-      <Modal isOpen={isOpen} onClose={isClose} title="Add Job"><JobForm/></Modal>
+      <Modal isOpen={isOpen} onClose={closeModal} title="Add Job">
+        <JobForm onClose={closeModal} />
+      </Modal>
     </section>
   );
 }
