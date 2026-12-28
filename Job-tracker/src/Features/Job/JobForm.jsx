@@ -3,7 +3,8 @@ import Button from '../../components/Button.jsx';
 import { useState } from 'react';
 import { useJobDispatch } from '../../hooks/jobHooks.js';
 
-export default function JobForm({ onClose }) {   // onClose: galing sa JobPage
+export default function JobForm({ onClose }) {  
+
   // ang "intake slip": laman ng tina-type
   const [form, setForm] = useState({
     customerName: '',
@@ -20,17 +21,17 @@ export default function JobForm({ onClose }) {   // onClose: galing sa JobPage
   const disabled = Object.values(form).some((value) => value === '');
 
   function handleAdd(e) {
-    e.preventDefault();          
-    dispatch({                     
-      type: 'added',               
-      id: crypto.randomUUID(),      
+    e.preventDefault();
+    dispatch({
+      type: 'added',
+      id: crypto.randomUUID(),
       customerName: form.customerName,
       contact: form.contact,
       address: form.address,
       gadget: form.gadget,
       issue: form.issue,
-    });                             
-    onClose();                       
+    });
+    onClose();
   }
 
   return (
