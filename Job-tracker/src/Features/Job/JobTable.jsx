@@ -21,6 +21,7 @@ export default function JobTable() {
               <th>Gadget</th>
               <th>Issue</th>
               <th>Status</th>
+              <th>Action</th>
             </tr>
           </thead>
           <tbody>
