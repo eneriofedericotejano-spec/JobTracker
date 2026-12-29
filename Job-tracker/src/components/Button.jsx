@@ -1,6 +1,9 @@
-export default function Button({children, onClick, disabled}) {
+import '../design/Button.css';
 
-    return (
-        <button onClick={onClick} disabled={disabled}>{children}</button>
-    );
+export default function Button({ children, variant = 'primary', ...props }) {
+  return (
+    <button className={`btn btn-${variant}`} {...props}>
+      {children}
+    </button>
+  );
 }
