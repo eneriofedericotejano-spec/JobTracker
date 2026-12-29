@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Reddit+Mono:wght@400;500&family=Reddit+Sans:wght@400;500;600&display=swap');
+
+:root {
+    --font-heading: 'Red Hat Display', sans-serif;
+    --font-body: 'Reddit Sans', sans-serif;
+    --font-mono: 'Reddit Mono', monospace;
+
+    --color-bg: #f3ecee;
+    --color-surface: #ffffff;
+    --color-line: #ddd3d7;
+    --color-text: #1c1a1f;
+    --color-text-muted: #6f6675;
+    --color-danger: #c4183c;
+    --color-pending: #8a5a00;
+    --color-progress:  #DBBED6;
+    --color-done: #166534;
+    --color-modal-bg: #2d2233;
+    --color-modal-text: #f4f1f5;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+button, input, select { font: inherit; }
