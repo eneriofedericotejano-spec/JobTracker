@@ -1,0 +1,53 @@
+.btn {
+  padding: 6px 14px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  box-shadow: 0 3px 6px rgb(0 0 0 / 0.25);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgb(0 0 0 / 0.3);
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.25);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-primary {
+  color: var(--color-surface);
+  background-color: var(--color-text);
+  font-weight: 800;
+}
+
+.btn-primary:hover {
+  background-color: #4a3d52;
+}
+
+.btn-save {
+  color: var(--color-surface);
+  background-color: var(--color-progress);
+}
+
+
+.btn-save:hover {
+  background-color: #2b55c4;
+}
+
+.btn-cancel {
+  color: var(--color-surface);
+  background-color: #2b282a;
+}

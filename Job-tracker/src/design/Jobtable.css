@@ -1,0 +1,47 @@
+table {
+  margin-top: 16px;
+  border-collapse: collapse;
+  background-color: var(--color-surface);
+  border-radius: 8px;
+  box-shadow:
+    0 1px 3px rgb(0 0 0 / 0.08),
+    0 4px 12px rgb(0 0 0 / 0.06);
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-line);
+}
+
+th {
+  color: var(--color-text-muted);
+}
+
+/* status */
+select {
+  padding: 4px 8px;
+}
+
+select.pending {
+  color: var(--color-pending);
+}
+
+select.in-progress {
+  color: var(--color-progress);
+}
+
+select.done {
+  color: var(--color-done);
+}
+
+option {
+  color: var(--color-text);
+}
+
+.empty-message {
+  text-align: center;
+  font-size: 1.5rem;
+  color: var(--color-text-muted);
+}

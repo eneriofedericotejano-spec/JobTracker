@@ -1,0 +1,38 @@
+.job-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.job-form div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.job-form label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.job-form input,
+.job-form textarea {
+    width: 100%;
+    padding: 10px 14px;
+    background-color: #2b282a;
+    color: inherit;
+    border: 1px solid #3d383b;
+    border-radius: 10px;
+}
+
+.job-form > button {
+    align-self: flex-end;
+    background-color: #dcbfd6;
+    color: #2d2233;
+}
+
+.job-form .form-actions {
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 8px;
+}
