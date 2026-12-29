@@ -1,6 +1,7 @@
 import Modal from '../../components/Modal.jsx';
 import JobTable from './JobTable.jsx';
 import Button from '../../components/Button.jsx';
+import '../../design/jobPage.css';
 import JobForm from './JobForm.jsx';
 import { useState } from 'react';
 
@@ -17,10 +18,14 @@ export default function JobPage() {
 
   return (
     <section className="jobpage-section">
-      <h1>Jobs</h1>
+      <div className="header-container">
+        <h1>Jobs</h1>
+        <Button onClick={addButton}>
+          + Add Job
+        </Button>
+      </div>
       <JobTable />
-      <Button onClick={addButton}> Add Job</Button>
-      <Modal isOpen={isOpen} onClose={closeModal} title="Add Job">
+      <Modal isOpen={isOpen} onClose={closeModal} title="Add Job" showClose={false}>
         <JobForm onClose={closeModal} />
       </Modal>
     </section>

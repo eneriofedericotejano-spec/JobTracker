@@ -17,7 +17,7 @@ export default function JobRow({ job }) {
 
   return (
     <tr>
-      <td>{job.id}</td>
+      <td>{job.id.slice(0,8)}</td>
       <td>{job.customerName}</td>
       <td>{job.contact}</td>
       <td>{job.address}</td>
