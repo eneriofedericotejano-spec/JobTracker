@@ -3,10 +3,12 @@ import JobTable from './JobTable.jsx';
 import Button from '../../components/Button.jsx';
 import '../../design/Jobpage.css';
 import JobForm from './JobForm.jsx';
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 
 export default function JobPage() {
   const [isOpen, setIsOpen] = useState(false);
+
+  const buttonRef = useRef(null);
 
   function addButton() {
     setIsOpen(true);
@@ -14,6 +16,7 @@ export default function JobPage() {
 
   function closeModal() {
     setIsOpen(false);
+    buttonRef.current.focus();
   }
 
   return (
@@ -21,7 +24,7 @@ export default function JobPage() {
       <section className="jobpage-section">
         <div className="header-container">
           <h1>Jobs</h1>
-          <Button onClick={addButton}>
+          <Button onClick={addButton} ref={buttonRef}>
             + Add Job
           </Button>
         </div>
