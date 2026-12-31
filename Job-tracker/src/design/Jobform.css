@@ -11,28 +11,37 @@
 }
 
 .job-form label {
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-text-muted);
 }
 
 .job-form input,
 .job-form textarea {
     width: 100%;
-    padding: 10px 14px;
-    background-color: #2b282a;
-    color: inherit;
-    border: 1px solid #3d383b;
-    border-radius: 10px;
+    padding: 9px 12px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.15s ease;
 }
 
-.job-form > button {
-    align-self: flex-end;
-    background-color: #dcbfd6;
-    color: #2d2233;
+.job-form input::placeholder,
+.job-form textarea::placeholder {
+    color: var(--color-text-subtle);
+}
+
+.job-form input:focus,
+.job-form textarea:focus {
+    border-color: #52525b;
 }
 
 .job-form .form-actions {
     flex-direction: row;
     justify-content: flex-end;
     gap: 8px;
+    margin-top: 4px;
 }
