@@ -7,29 +7,33 @@ export default function JobTable() {
 
   return (
     <section>
-      <table>
-        <thead>
-          <tr>
-            <th>Customer ID</th>
-            <th>Customer Name</th>
-            <th>Contact</th>
-            <th>Address</th>
-            <th>Gadget</th>
-            <th>Issue</th>
-            <th>Status</th>
-            <th>Action</th>
-          </tr>
-        </thead>
-        <tbody>
-          {jobs.length === 0 ? (
+      <div className="table-scroll">
+        <table>
+          <thead>
             <tr>
-              <td className="empty-message" colSpan={8}>No Item!</td>
+              <th>Customer ID</th>
+              <th>Customer Name</th>
+              <th>Contact</th>
+              <th>Address</th>
+              <th>Gadget</th>
+              <th>Issue</th>
+              <th>Status</th>
+              <th>Action</th>
             </tr>
-          ) : (
-            jobs.map((job) => <JobRow key={job.id} job={job} />)
-          )}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {jobs.length === 0 ? (
+              <tr>
+                <td className="empty-message" colSpan={8}>
+                  No Item!
+                </td>
+              </tr>
+            ) : (
+              jobs.map((job) => <JobRow key={job.id} job={job} />)
+            )}
+          </tbody>
+        </table>
+      </div>
     </section>
   );
 }
