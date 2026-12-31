@@ -5,19 +5,33 @@
     --font-body: 'Reddit Sans', sans-serif;
     --font-mono: 'Reddit Mono', monospace;
 
-    --color-bg: #f3ecee;
-    --color-surface: #ffffff;
-    --color-line: #ddd3d7;
-    --color-text: #1c1a1f;
-    --color-text-muted: #6f6675;
-    --color-danger: #c4183c;
-    --color-pending: #8a5a00;
-    --color-progress:  #DBBED6;
-    --color-done: #166534;
-    --color-modal-bg: #2d2233;
-    --color-modal-text: #f4f1f5;
+    --color-bg: #09090b;
+    --color-topbar: #0a0a0c;
+    --color-surface: #101012;
+    --color-surface-header: #161619;
+    --color-surface-hover: #141418;
+    --color-line: #1e1e22;
+    --color-border: #232328;
+    --color-text: #f4f4f5;
+    --color-text-secondary: #e4e4e7;
+    --color-text-muted: #9a9aa4;
+    --color-text-subtle: #787882;
+    --color-danger: #d96370;
+    --color-danger-bg: rgb(185 45 60 / 0.14);
+    --color-danger-border: rgb(210 70 85 / 0.28);
+    --color-pending: #d9a441;
+    --color-pending-bg: rgb(180 120 20 / 0.16);
+    --color-pending-border: rgb(217 164 65 / 0.30);
+    --color-progress: #5b9cf5;
+    --color-progress-bg: rgb(45 100 190 / 0.18);
+    --color-progress-border: rgb(91 156 245 / 0.32);
+    --color-done: #3fa86b;
+    --color-done-bg: rgb(34 139 78 / 0.18);
+    --color-done-border: rgb(63 168 107 / 0.30);
+    --color-modal-bg: #121215;
+    --color-modal-text: #f4f4f5;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-button, input, select { font: inherit; }
+button, input, select, textarea { font: inherit; }
