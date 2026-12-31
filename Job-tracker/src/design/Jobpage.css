@@ -1,12 +1,26 @@
 /* page */
+:root {
+    --sidebar-space: 240px;
+}
+
 body {
-    width: fit-content;
     min-height: 100dvh;
-    margin: 0 auto;
-    padding: 32px 16px;
     background-color: var(--color-bg);
     color: var(--color-text);
     font-family: var(--font-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+.jobpage-shell {
+    min-height: 100dvh;
+    background-color: var(--color-bg);
+}
+
+.jobpage-section {
+    width: calc(100% - var(--sidebar-space));
+    margin-left: var(--sidebar-space);
+    padding: 32px 32px 48px;
 }
 
 h1,
@@ -15,13 +29,30 @@ h2 {
     font-family: var(--font-heading);
 }
 
+.jobpage-section h1 {
+    color: var(--color-text);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
 /* header */
 .header-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-bottom: 20px;
 }
 
 .header-container h1 {
     margin-bottom: 0;
+}
+
+@media (max-width: 720px) {
+    .jobpage-section {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px 16px 32px;
+    }
 }
