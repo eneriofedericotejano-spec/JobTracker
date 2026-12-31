@@ -1,53 +1,72 @@
 .btn {
-  padding: 6px 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
   cursor: pointer;
   border: 1px solid transparent;
-  border-radius: 6px;
-  box-shadow: 0 3px 6px rgb(0 0 0 / 0.25);
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+  box-shadow: none;
   transition:
-    transform 0.2s ease,
-    background-color 0.2s ease,
-    box-shadow 0.2s ease;
-}
-
-.btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 12px rgb(0 0 0 / 0.3);
-}
-
-.btn:active {
-  transform: scale(0.95);
-  box-shadow: 0 1px 3px rgb(0 0 0 / 0.25);
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
 }
 
 .btn:disabled {
   cursor: not-allowed;
-  opacity: 0.5;
-  transform: none;
-  box-shadow: none;
+  opacity: 0.45;
 }
 
 .btn-primary {
-  color: var(--color-surface);
-  background-color: var(--color-text);
-  font-weight: 800;
+  color: #09090b;
+  background-color: #fafafa;
+  border-color: #fafafa;
 }
 
 .btn-primary:hover {
-  background-color: #4a3d52;
+  background-color: #e4e4e7;
+  border-color: #e4e4e7;
 }
 
 .btn-save {
-  color: var(--color-surface);
-  background-color: var(--color-progress);
+  color: #09090b;
+  background-color: #fafafa;
+  border-color: #fafafa;
 }
 
-
-.btn-save:hover {
-  background-color: #2b55c4;
+.btn-save:hover:not(:disabled) {
+  background-color: #e4e4e7;
+  border-color: #e4e4e7;
 }
 
 .btn-cancel {
-  color: var(--color-surface);
-  background-color: #2b282a;
+  color: var(--color-text-secondary);
+  background-color: #18181b;
+  border-color: var(--color-border);
+}
+
+.btn-cancel:hover {
+  background-color: #222226;
+  border-color: #323238;
+}
+
+.btn-delete {
+  padding: 5px 12px;
+  color: var(--color-danger);
+  background-color: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.btn-delete:hover {
+  color: #ee7d89;
+  background-color: rgb(185 45 60 / 0.24);
+  border-color: rgb(220 80 95 / 0.45);
 }
